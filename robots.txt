@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leadsmaps.aimpospot.com/sitemap.xml
